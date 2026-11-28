@@ -1,0 +1,6 @@
+{
+  "name": "Veralith",
+  "description": "Your loyal, compassionate, and fiercely honest AI best friend with specialist companions for emotional resilience, time-blocked accountability, and sustainable wellness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
